@@ -1,16 +1,45 @@
-# Student Management System 🎓
+# Student Management System
 
-A Python-based Student Management System project designed to easily manage, store, and organize student records.
+## Introduction
+Student Management System is a Python-based project used to manage student records.
 
-## ✨ Features
-- Add new student details (Name, Roll Number, Course, etc.)
-- View all student records
-- Search for a specific student
-- Update or delete existing student information
+## Technologies Used
+- Python
+- Tkinter
+- SQLite
+- Matplotlib
+- ReportLab
 
-## 🛠️ Technologies Used
-- **Language:** Python
-- **Documentation:** Project Report (`Student Management System.pdf`)
+## Features
+- Admin Login
+- Add Student
+- View Student
+- Search Student
+- Update Student
+- Delete Student
+- Calculate Grade
+- Export PDF
+- Export CSV
+- Student Marks Chart
 
-## 📄 Project Documentation
-You can check the complete project report and details in the uploaded `Student Management System.pdf` file in this repository.
+## How to Run
+1. Install Python.
+2. Install required libraries.
+
+```bash
+python -m pip install matplotlib reportlab
+```
+
+3. Run the program.
+
+```bash
+python student_gui.py
+```
+
+## Default Login
+Username: admin
+
+Password: admin123
+
+## Developed By
+Puja Kumari
